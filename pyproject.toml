@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "memweave"
+version = "0.1.0"
+description = "Graph-native cross-agent memory fabric with orthogonal multi-graph architecture"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [
+    {name = "jayavibhavnk"},
+]
+keywords = ["ai", "agents", "memory", "graph", "rag", "cross-agent", "llm"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+    "networkx>=3.0",
+    "numpy>=1.24",
+]
+
+[project.optional-dependencies]
+openai = ["openai>=1.0"]
+embeddings = ["sentence-transformers>=2.2"]
+all = ["openai>=1.0", "sentence-transformers>=2.2"]
+dev = ["pytest>=7.0", "pytest-asyncio>=0.21"]
+
+[project.urls]
+Homepage = "https://github.com/jayavibhavnk/memweave"
+Repository = "https://github.com/jayavibhavnk/memweave"
+
+[tool.setuptools.packages.find]
+include = ["memweave*"]
